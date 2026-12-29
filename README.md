@@ -1,2 +1,7 @@
-# library_manegament
-A System to manage library book,student,and book records
+# library_management
+A System to manage library book,student,and book record
+# software Requirement
+* python
+* HTML
+* css
+
